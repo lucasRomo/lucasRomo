@@ -5,8 +5,10 @@
 
 Soy un Desarrollador de Software enfocado en construir soluciones digitales robustas y escalables, equilibrando una gran experiencia de usuario con los objetivos de negocio.
 
-* 🚀 Actualmente desarrollo un sistema de gestión comercial integral con e-commerce utilizando **NestJS** y **React.js**.
-* 🎓 Estudiante de 3° año de la tecnicatura en Desarrollo de Software en el I.S.A.U.I., enfocado en arquitecturas de software, metodologías ágiles y bases de datos relacionales.
+* 💼 Actualmente trabajo como soporte técnico en **Konecta**.
+* 🎓 Técnico Superior en Desarrollo de Software, recibido en el I.S.A.U.I. en 2026.
+* 🚀 Mi proyecto final fue [GestaPro](https://gestapro-demo.vercel.app/), un sistema web de gestión para centros de copiado hecho con **React**, **TypeScript**, **Spring Boot** y **PostgreSQL**.
+* 🌐 Mis proyectos y demos están en [lucasromo.github.io](https://lucasromo.github.io/).
 
 ### 🌏 Conectemos:
 
