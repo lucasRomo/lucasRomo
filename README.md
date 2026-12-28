@@ -8,6 +8,7 @@ Soy un Desarrollador de Software enfocado en construir soluciones digitales robu
 * 💼 Actualmente trabajo como soporte técnico en **Konecta**.
 * 🎓 Técnico Superior en Desarrollo de Software, recibido en el I.S.A.U.I. en 2026.
 * 🚀 Mi proyecto final fue [GestaPro](https://gestapro-demo.vercel.app/), un sistema web de gestión para centros de copiado hecho con **React**, **TypeScript**, **Spring Boot** y **PostgreSQL**.
+* 🤖 Lo último: un [bot de soporte por WhatsApp](https://lucasromo.github.io/bot-soporte-whatsapp/) en Python y [Sin conexión](https://lucasromo.github.io/sin-conexion/), un simulador de fallas de red.
 * 🌐 Mis proyectos y demos están en [lucasromo.github.io](https://lucasromo.github.io/).
 
 ### 🌏 Conectemos:
